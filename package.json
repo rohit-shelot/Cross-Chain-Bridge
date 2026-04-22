@@ -1,0 +1,26 @@
+{
+  "name": "cross-chain-bridge",
+  "version": "1.0.0",
+  "description": "Cross-chain token bridge with Solidity contracts, validator service, and Next.js frontend",
+  "private": true,
+  "scripts": {
+    "deploy:source": "node scripts/deploy-source.js",
+    "deploy:destination": "node scripts/deploy-destination.js",
+    "initialize": "node scripts/initialize-bridges.js",
+    "mint": "node scripts/mint-tokens.js",
+    "validator": "node scripts/validator.js",
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "node": "npx hardhat node",
+    "frontend": "npm run dev --prefix frontend"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.11.1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.22.2"
+  }
+}
